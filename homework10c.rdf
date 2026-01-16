@@ -1,0 +1,137 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24/"
+     xml:base="http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:untitled-ontology-24="http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#manages -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#manages"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#age -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#age"/>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#mbox -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#mbox"/>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#name -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#name"/>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#salary -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#salary"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#employee -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#employee"/>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#manager -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#manager"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#a -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#a">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#manager"/>
+        <untitled-ontology-24:manages rdf:resource="http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#b"/>
+        <untitled-ontology-24:age rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">28</untitled-ontology-24:age>
+        <untitled-ontology-24:name>Alice</untitled-ontology-24:name>
+        <untitled-ontology-24:salary rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">16</untitled-ontology-24:salary>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#b -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#b">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#employee"/>
+        <untitled-ontology-24:age rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">32</untitled-ontology-24:age>
+        <untitled-ontology-24:mbox>mailto:bob@work.example</untitled-ontology-24:mbox>
+        <untitled-ontology-24:name>Bob</untitled-ontology-24:name>
+        <untitled-ontology-24:salary rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">18</untitled-ontology-24:salary>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#c -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#c">
+        <rdf:type rdf:resource="http://www.semanticweb.org/saiid/ontologies/2025/11/untitled-ontology-24#employee"/>
+        <untitled-ontology-24:age rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">27</untitled-ontology-24:age>
+        <untitled-ontology-24:name>Tim</untitled-ontology-24:name>
+        <untitled-ontology-24:salary rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">14</untitled-ontology-24:salary>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
